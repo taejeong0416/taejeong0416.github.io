@@ -40,7 +40,7 @@
   <div class="hero-img reveal" data-count="{{ page.images.size }}">
     <div class="collage" id="stack" data-count="{{ shown }}" tabindex="0" aria-label="프로젝트 이미지, 좌우 화살표로 넘긴다">
       {%- for im in page.images %}
-      <figure class="photo" data-cap="{{ im.cap }}"><div class="img"><img src="{{ '/assets/' | append: im.file | relative_url }}" alt="{{ im.alt | default: im.cap }}"></div><figcaption class="cap">{{ im.cap }}</figcaption></figure>
+      <figure class="photo" data-cap="{{ im.cap }}"><div class="img"><img src="{{ '/assets/' | append: im.file | relative_url }}" alt="{{ im.alt | default: im.cap }}"></div></figure>
       {%- endfor %}
     </div>
     <div class="gallery-info">
