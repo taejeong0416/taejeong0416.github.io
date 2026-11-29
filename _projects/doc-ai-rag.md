@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 5
 title: 문서 AI RAG MVP
 nav: 문서 AI RAG
 summary: 문서를 올리면 OCR로 읽고 종류를 분류한 뒤 내용으로 질문에 답하는 문서 AI 웹 애플리케이션

@@ -1,5 +1,5 @@
 ---
-order: 7
+order: 6
 featured: false
 field: 정책 설계
 title: 납본 보상 바우처화를 통한 출판 생태계 순환 설계

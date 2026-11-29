@@ -1,5 +1,5 @@
 ---
-order: 1
+order: 2
 title: "Be:live"
 nav: "Be:live"
 summary: 취향 기반 공공임대주택 추천 서비스

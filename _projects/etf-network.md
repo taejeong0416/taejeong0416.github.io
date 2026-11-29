@@ -1,5 +1,5 @@
 ---
-order: 6
+order: 7
 featured: false
 field: 데이터 분석
 title: ETF 공동보유 네트워크와 유동성 왜곡
