@@ -61,7 +61,7 @@
   {%- capture n %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endcapture %}
   <section class="sec">
     <div class="side"><div class="n">{{ n }}</div><h2>{{ heading }}</h2></div>
-    <div class="body reveal">{{ hb[1] }}</div>
+    <div class="body">{{ hb[1] }}</div>
   </section>
   {%- endfor %}
 
