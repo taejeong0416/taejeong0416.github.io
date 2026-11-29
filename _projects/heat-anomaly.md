@@ -6,8 +6,8 @@ summary: 전년 동일자 대비 ±30% 규칙이 놓치던, 시간 패턴만 바
 description: 한국지역난방공사 열 원격검침 데이터에서 시간 패턴만 바뀌는 이상 사용을 비지도 학습으로 찾은 프로젝트
 lede: 한국지역난방공사 열 원격검침 데이터에서 전년 동일자 대비 ±30% 규칙이 놓치던, 시간 패턴만 바뀌는 이상 사용을 비지도 학습으로 찾는다. 2026 기후부 AX 아이디어 경진대회에 2인 팀으로 제출했다.
 meta:
-  - { label: 팀, value: 2인 팀 }
-  - { label: 기간, value: 2026.04-05 }
+  - { label: 역할, value: "2인 팀에서 분석 설계와 모델링, 검증" }
+  - { label: 기간, value: 2026.05 }
   - { label: 데이터, value: 한국지역난방공사 공공데이터, card: false }
   - { label: 기술, value: "Python, scikit-learn, PyTorch, stumpy, SHAP", card: "GMM, Isolation Forest, Autoencoder, SHAP" }
   - { label: 상태, value: "대회 제출, 미수상" }

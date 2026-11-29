@@ -6,7 +6,7 @@ summary: 문서를 올리면 OCR로 읽고 종류를 분류한 뒤 내용으로 
 description: 미래내일 일경험 프로그램에서 오픈소스 OCR과 sLLM을 평가하고 문서 AI RAG MVP를 만든 프로젝트
 lede: 오픈소스 OCR과 sLLM 후보를 물류와 은행 문서로 평가해 스택을 고르고, 문서 업로드부터 OCR, 분류, RAG 질의응답까지 동작하는 MVP를 만들었다. 미래내일 일경험 프로그램에서 언커먼랩 과제를 4인 팀으로 8주 동안 수행했고, 나는 모델 평가 실험과 백엔드 성능 개선을 맡았다.
 meta:
-  - { label: 역할, value: 4인 팀에서 리서치와 백엔드 }
+  - { label: 역할, value: "4인 팀에서 모델 평가 실험과 백엔드 성능 개선" }
   - { label: 기간, value: 2026.04-05 }
   - { label: 기술, value: "PaddleOCR-VL, vLLM, Ollama, Qdrant, FastAPI, Next.js", card: "PaddleOCR-VL, Qdrant, FastAPI" }
   - { label: 프로그램, value: "미래내일 일경험, 참여 기업 언커먼랩", card: false }

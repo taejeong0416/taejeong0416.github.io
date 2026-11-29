@@ -458,15 +458,28 @@ if (window.self !== window.top) {
     </div>
   </div>
 
-  <div class="row proj">
+  <div class="row proj with-shots">
     <span class="when">2026.04~</span>
     <div>
       <p class="ttl">마지미 — 청년 혜택 추천 플랫폼</p>
       <p class="sub">부산대학교 창업동아리</p>
-      <p class="desc">청년 정책 · 장학금 · 기업 · 대학 · 금융 혜택을 추천하고 신청 준비까지 돕는 서비스. AI 비서가 조건 확인부터 서류 준비까지 처리하되, 상태를 바꾸는 행동은 사용자 확인을 거친 뒤에만 실행하는 구조.</p>
-      <p class="role-note"><b>3인 팀</b> 서류 작성 도우미, 모바일 앱의 조건 입력과 추천 흐름, 푸시 알림 개발</p>
+      <p class="desc">청년 정책 · 장학금 · 기업 · 대학 · 금융 혜택을 추천하고 신청 준비까지 돕는 서비스. AI 혜택 비서의 평가를 사용자가 실제로 받는 확인 카드 기준으로 바꿔, 플래너 점수에 가려진 카드 누락을 찾아 줄임.</p>
+      <p class="role-note"><b>3인 팀</b> AI 혜택 비서의 평가와 개선, 모바일 앱의 화면 흐름과 알림 API 개발</p>
       <div class="stack">
-        <span>React Native · Expo</span><span>Next.js</span><span>Rust · Axum</span><span>PostgreSQL</span><span>Docker</span>
+        <span>Rust · Axum</span><span>Ollama</span><span>React Native · Expo</span><span>TypeScript</span><span>PostgreSQL</span>
+      </div>
+    </div>
+    <div class="shots">
+      <div class="stage">
+        <div class="frame">
+          <img src="../assets/mazimi-keyvisual.jpg" alt="마지미 키비주얼, 홈과 혜택 상세, 마지미 비서의 확인 카드 화면" loading="lazy">
+        </div>
+        <button class="arrow prev" type="button" aria-label="이전 장면">‹</button>
+        <button class="arrow next" type="button" aria-label="다음 장면">›</button>
+      </div>
+      <div class="bar">
+        <div class="dots"></div>
+        <span class="cap"></span>
       </div>
     </div>
   </div>
@@ -479,15 +492,15 @@ if (window.self !== window.top) {
       <p class="desc">공공임대 당첨자 절반이 입주를 포기하는 문제에 정량 조건이 아닌 생활취향 기반 추천으로 접근. 취향은 직접 묻지 않고 가상 매물 A/B 비교에서 학습해 우선순위와 포기 지점을 파악.</p>
       <p class="role-note"><b>4인 팀</b> 서비스 구현을 맡고 취향 학습 모델 설계에 참여</p>
       <div class="stack">
-        <span>React · Vite</span><span>NestJS</span><span>PostGIS</span><span>Prisma</span><span>Claude API</span><span>Naver Maps</span>
+        <span>React</span><span>TypeScript</span><span>Naver Maps</span><span>Claude API</span><span>Gemini API</span><span>Cloudflare Pages</span>
       </div>
     </div>
     <div class="shots">
       <div class="stage">
         <div class="frame">
           <img src="../assets/report-belive-1.jpg" alt="발표자료 표지" loading="lazy">
-          <img src="../assets/report-belive-2.jpg" alt="가상 매물을 비교하게 해 사용자 선호를 파악하는 온보딩" loading="lazy">
           <img src="../assets/report-belive-3.jpg" alt="입력한 위치 주변 공공임대를 취향 적합도와 함께 보여주는 지도 탭" loading="lazy">
+          <img src="../assets/report-belive-2.jpg" alt="가상 매물을 비교하게 해 사용자 선호를 파악하는 온보딩" loading="lazy">
         </div>
         <button class="arrow prev" type="button" aria-label="이전 장면">‹</button>
         <button class="arrow next" type="button" aria-label="다음 장면">›</button>
@@ -507,13 +520,14 @@ if (window.self !== window.top) {
       <p class="desc">공간 · 사람 · 자본을 연결해 도심 공실을 스마트팜 매장으로 바꾸는 운영 플랫폼. 투자금은 은행 분리계좌에 두고 블록체인에는 지분과 집행 기록만 남기며, AI가 계약서 · 영수증 · 현장사진을 대조해 통과한 단계의 설비 대금만 지급하는 구조.</p>
       <p class="role-note"><b>4인 팀</b> 백엔드를 맡아 AI 증빙 검증 파이프라인과 스마트컨트랙트 연계 구현</p>
       <div class="stack">
-        <span>Next.js · TS</span><span>Supabase</span><span>Vercel</span><span>Solidity · Foundry</span><span>OCR · Vision</span>
+        <span>Next.js · TS</span><span>Prisma</span><span>Supabase</span><span>Solidity · Foundry</span><span>OmniOne Chain</span><span>Gemini API</span>
       </div>
     </div>
     <div class="shots">
       <div class="stage">
         <div class="frame">
           <img src="../assets/report-farmpi-1.jpg" alt="FarmFi 웹과 운영자 앱 화면" loading="lazy">
+          <img src="../assets/farmfi.png" alt="팜피 서비스 첫 화면" loading="lazy">
           <img src="../assets/report-farmpi-2.jpg" alt="공실 발굴부터 성과 배분까지 웹 · 앱 · 매장을 잇는 운영 흐름" loading="lazy">
           <img src="../assets/report-farmpi-3.jpg" alt="본인확인부터 단계별 설비 대금 지급과 배당까지의 자금 구조" loading="lazy">
         </div>
@@ -530,12 +544,12 @@ if (window.self !== window.top) {
   <div class="row proj">
     <span class="when">2026.05</span>
     <div>
-      <p class="ttl">열 원격검침 이상탐지</p>
+      <p class="ttl">열 원격검침 이상사용 탐지</p>
       <p class="sub">2026 기후부 AX 아이디어 경진대회 · 한국지역난방공사 데이터</p>
-      <p class="desc">라벨이 없는 시계열 검침 데이터에서 이상 구간을 찾는 비지도 이상탐지. GMM · IsolationForest · Autoencoder를 앙상블해 단일 모델의 오탐 편향을 상쇄.</p>
-      <p class="role-note"><b>2인 팀</b> 모델 설계와 앙상블 구성, 검증 담당</p>
+      <p class="desc">전년 동일자 대비 ±30% 규칙이 놓치던, 시간 패턴만 바뀌는 이상 사용을 비지도 학습으로 찾는 분석. 점검 후보를 놓치는 비용이 더 크다고 보고 F1보다 Recall을 우선한 판정 구조를 선택.</p>
+      <p class="role-note"><b>2인 팀</b> 분석 설계와 모델링, 검증 담당</p>
       <div class="stack">
-        <span>Python</span><span>scikit-learn</span><span>GMM</span><span>IsolationForest</span><span>Autoencoder</span>
+        <span>Python</span><span>scikit-learn</span><span>PyTorch</span><span>SHAP</span>
       </div>
     </div>
   </div>
@@ -545,10 +559,10 @@ if (window.self !== window.top) {
     <div>
       <p class="ttl">문서 AI RAG MVP</p>
       <p class="sub">오달 미래내일 일경험 · 언커먼랩</p>
-      <p class="desc">도메인 특화 AI 후보군을 벤치마킹해 OCR · sLLM 스택을 선정하고, 문서를 올리면 OCR로 읽어 분류한 뒤 질의응답까지 이어지는 RAG 서비스를 개발. 임베딩과 벡터 검색 파이프라인 설계, 결과 검증을 담당.</p>
-      <p class="role-note"><b>4인 팀</b> 모델 리서치와 벤치마킹, 백엔드 파이프라인 설계 담당</p>
+      <p class="desc">문서를 올리면 OCR로 읽고 종류를 분류한 뒤 내용으로 질문에 답하는 문서 AI MVP. 표가 청킹에서 잘리는 문제를 overlap으로 복원할 수 없음을 실험으로 확인하고 표 단위 전처리를 제안.</p>
+      <p class="role-note"><b>4인 팀</b> 모델 평가 실험과 백엔드 성능 개선 담당</p>
       <div class="stack">
-        <span>FastAPI</span><span>Qdrant</span><span>임베딩</span><span>OCR</span><span>sLLM</span>
+        <span>PaddleOCR-VL</span><span>vLLM</span><span>Ollama</span><span>Qdrant</span><span>FastAPI</span>
       </div>
     </div>
   </div>
@@ -556,7 +570,7 @@ if (window.self !== window.top) {
   <div class="row proj with-shots">
     <span class="when">2026.03~04</span>
     <div>
-      <p class="ttl">납본 보상 바우처화 — 출판 생태계 순환 설계</p>
+      <p class="ttl">납본 보상 바우처화를 통한 출판 생태계 순환 설계</p>
       <p class="sub">미래도서관 정책 아이디어 해커톤 · <span class="rank">최우수상 1위</span></p>
       <p class="desc">생성형 AI 대량출판에 대응해 AI 판별이나 창작성 심사 없이 납본제도의 보상 방식만 재설계하는 안을 제시. 납본 보상금을 현금에서 출판 생태계 전용 바우처로 전환해 대량출판의 경제적 유인을 조정하고, 가맹 체계와 3단계 시행안까지 설계.</p>
       <p class="role-note"><b>2인 팀</b> 문제 정의부터 제도 설계, 제안서 작성까지 공동 수행</p>
@@ -567,9 +581,9 @@ if (window.self !== window.top) {
     <div class="shots">
       <div class="stage">
         <div class="frame">
-          <img src="../assets/report-nabbon-1.jpg" alt="제안서 표지" loading="lazy">
-          <img src="../assets/report-nabbon-2.jpg" alt="납본 보상을 현금이 아닌 바우처로 제공하자는 핵심 제안" loading="lazy">
-          <img src="../assets/report-nabbon-3.jpg" alt="납본 접수부터 국립중앙도서관 정산까지 바우처 운용 흐름" loading="lazy">
+          <img src="../assets/nabbon-slide-1.jpg" alt="납본 보상 바우처화를 통한 출판 생태계 순환 설계, 팀 아비아" loading="lazy">
+          <img src="../assets/nabbon-slide-2.jpg" alt="현행 제도에서 바우처로 바꾸는 전환 방향과 기대 구조" loading="lazy">
+          <img src="../assets/nabbon-slide-3.jpg" alt="바우처 설계 원칙과 납본 접수부터 정산까지의 운용 흐름" loading="lazy">
         </div>
         <button class="arrow prev" type="button" aria-label="이전 장면">‹</button>
         <button class="arrow next" type="button" aria-label="다음 장면">›</button>
@@ -609,8 +623,8 @@ if (window.self !== window.top) {
       <div class="stage">
         <div class="frame">
           <img src="../assets/report-misbunyang-1.jpg" alt="제출 보고서 표지" loading="lazy">
-          <img src="../assets/report-misbunyang-2.jpg" alt="패널 이중 고정효과 회귀모형 설계" loading="lazy">
           <img src="../assets/report-misbunyang-3.jpg" alt="부산시 구·군별 기본 리스크 수준 지도" loading="lazy">
+          <img src="../assets/report-misbunyang-2.jpg" alt="패널 이중 고정효과 회귀모형 설계" loading="lazy">
         </div>
         <button class="arrow prev" type="button" aria-label="이전 장면">‹</button>
         <button class="arrow next" type="button" aria-label="다음 장면">›</button>
@@ -648,7 +662,7 @@ if (window.self !== window.top) {
     <span class="when">2026.06~07</span>
     <div>
       <p class="ttl">하나 소셜벤처 유니버시티</p>
-      <p class="sub">팜피(FarmFi) 아이템으로 참가<br>8주간 창업 심화 과정 수료, 페르소나와 시장 분석, 수익모델 설계</p>
+      <p class="sub">팜피(FarmFi) 아이템으로 참가<br>4주간 창업 심화 과정 수료, 페르소나와 시장 분석, 수익모델 설계</p>
     </div>
   </div>
 

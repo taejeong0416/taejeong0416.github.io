@@ -11,7 +11,7 @@ meta:
   - { label: 역할, value: "2인 팀에서 데이터 구축과 모형 설계, 집필 공동 수행" }
   - { label: 기간, value: 2026.01-02 }
   - { label: 데이터, value: "국내 주식형 ETF와 미국 ETF 24개, 2022.01-2024.12 일별 패널", card: false }
-  - { label: 기술, value: "이중 고정효과 패널 회귀, 이벤트 스터디, Two-way Clustered SE", card: "이중 고정효과, 이벤트 스터디" }
+  - { label: 기술, value: "Python, 이중 고정효과 패널 회귀, 이벤트 스터디, Two-way Clustered SE", card: "이중 고정효과, 이벤트 스터디" }
   - { label: 상태, value: "공모전 제출, 미수상" }
 result: 충격일에 밀집도가 높은 국내 ETF일수록 NAV 괴리가 더 커졌다(β = 0.011, p = 0.038)
 ---

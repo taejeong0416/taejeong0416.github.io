@@ -8,7 +8,7 @@ description: 청년 혜택 추천 플랫폼 마지미에서 AI 혜택 비서의 
 lede: 청년을 위한 정책·장학금·기업·대학·금융 혜택 추천 플랫폼이다. 부산대학교 창업동아리 소속 3인 팀이 만들고 있고, 나는 AI 혜택 비서의 평가와 개선, 모바일 앱의 화면 흐름과 알림 API를 맡았다.
 meta:
   - { label: 역할, value: 3인 팀에서 AI 혜택 비서 평가와 모바일 앱 }
-  - { label: 기간, value: 2026.03-진행 중 }
+  - { label: 기간, value: 2026.04-진행 중 }
   - { label: 기술, value: "Rust(Axum), Ollama, React Native(Expo), TypeScript, PostgreSQL(Supabase)", card: "Rust Axum, Ollama 소형 모델, Expo" }
   - { label: 상태, value: "Android 테스트 빌드, 출시 전" }
 links:
