@@ -16,9 +16,9 @@ links:
   - { label: GitHub, url: "https://github.com/taejeong0416/bmc-housing-recommender" }
 result: DIVE 2026 글로벌 데이터 해커톤 발제사상 2위, 부산도시공사 청약센터 설문용 체험 서비스 운영
 images:
+  - { file: report-belive-1.jpg, cap: "해커톤 발표 표지, 부산도시공사 트랙 팀 아이브", alt: "상권과 취향 기반 공공임대주택 추천 웹 서비스 Be:live 발표 표지" }
   - { file: report-belive-3.jpg, cap: "지도 탭, 입력한 위치 주변 단지를 취향 적합도와 함께 보여 준다", alt: "부산 수영구 지도 위에 공공임대 단지 마커와 반경 원이 있고, 오른쪽 목록에 단지마다 적합도 점수와 보증금, 월세가 나온 화면" }
   - { file: report-belive-2.jpg, cap: "온보딩, 가상 매물 두 개를 비교해 취향을 학습한다", alt: "운동과 공원이 가까운 매물 A와 조용한 주거환경의 매물 B를 나란히 놓고 더 끌리는 쪽을 고르게 하는 온보딩 화면" }
-  - { file: report-belive-1.jpg, cap: "해커톤 발표 표지, 부산도시공사 트랙 팀 아이브", alt: "상권과 취향 기반 공공임대주택 추천 웹 서비스 Be:live 발표 표지" }
 ---
 
 ## 문제

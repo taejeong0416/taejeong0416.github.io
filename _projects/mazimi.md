@@ -13,6 +13,8 @@ meta:
   - { label: 상태, value: "Android 테스트 빌드, 출시 전" }
 links:
   - { label: GitHub, url: "https://github.com/woominsung1116/mazimi-app", note: "(공개 스냅샷)" }
+images:
+  - { file: mazimi-keyvisual.jpg, cap: "마지미 키비주얼, 홈과 혜택 상세, 마지미 비서의 확인 카드 화면", alt: "초록 배경 위에 마지미 로고와 함께 홈 화면, 혜택 목록, 혜택 상세, 마지미 비서가 관심 혜택 저장을 승인받는 확인 카드 화면이 기울어진 휴대폰 네 대에 담긴 키비주얼" }
 ---
 
 ## 문제

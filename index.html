@@ -79,7 +79,6 @@ a { color: inherit; text-decoration: none; }
 .photo::before { content: ''; position: absolute; inset: 0; background-image: var(--grain); opacity: .22; mix-blend-mode: multiply; filter: invert(1); pointer-events: none; }
 .photo .img { aspect-ratio: 16 / 10; overflow: hidden; background: #cfc9c1; }
 .photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
-.photo .cap { position: absolute; left: 12px; bottom: 9px; font-size: 12px; color: #5f574f; letter-spacing: .02em; }
 .collage[data-count="1"] .photo { top: 8%; }
 .photo[data-pos="0"] { z-index: 3; transform: rotate(-1.2deg); }
 .photo[data-pos="1"] { z-index: 2; transform: translate(13%, -14%) rotate(4.5deg) scale(.92); filter: brightness(.8); }
@@ -148,7 +147,6 @@ a { color: inherit; text-decoration: none; }
   .project .collage { order: -1; }
   .project h3 { font-size: 24px; }
   .photo { padding: 8px 8px 30px; }
-  .photo .cap { left: 10px; bottom: 8px; font-size: 11px; }
   .o-list { margin-top: 72px; }
   .o-row { grid-template-columns: 1fr 24px; gap: 4px 12px; scroll-margin-top: 64px; }
   .o-no, .o-name, .o-field, .o-when { grid-column: 1; }
@@ -239,7 +237,7 @@ a { color: inherit; text-decoration: none; }
         </div>
         <a class="collage" href="{{ p.url | relative_url }}" data-count="{{ shown }}" aria-label="{{ p.title }} 자세히 보기">
           {%- for im in p.images limit: 3 %}
-          <figure class="photo" data-pos="{{ forloop.index0 }}"><div class="img"><img src="{{ '/assets/' | append: im.file | relative_url }}" alt="{{ im.alt | default: im.cap }}"></div><figcaption class="cap">{{ im.cap }}</figcaption></figure>
+          <figure class="photo" data-pos="{{ forloop.index0 }}"><div class="img"><img src="{{ '/assets/' | append: im.file | relative_url }}" alt="{{ im.alt | default: im.cap }}"></div></figure>
           {%- endfor %}
         </a>
       </article>

@@ -14,9 +14,9 @@ meta:
   - { label: 상태, value: 최우수상 2위 }
 result: 지·산·학 연계 산업 수학 데이터 탐구 경진대회 최우수상 2위
 images:
+  - { file: report-misbunyang-1.jpg, cap: 발표자료 표지, alt: "사회·경제적 요인이 부산시 구·군별 미분양 주택에 미치는 영향 발표자료 표지" }
   - { file: report-misbunyang-3.jpg, cap: "구·군별 고정효과로 그린 기본 리스크 지도", alt: "부산 16개 구·군을 지역별 절편 크기에 따라 진하기를 달리해 칠한 지도와 고위험, 저위험 지역별 공급정책 제언" }
   - { file: report-misbunyang-2.jpg, cap: "1요인 FE 모형과 분석 4단계", alt: "지역 고정효과만 넣은 1요인 FE 모형의 선정 이유와 결정 요인, 분위수 비교, 기본 리스크, 요인 민감도로 이어지는 분석 4단계 수식" }
-  - { file: report-misbunyang-1.jpg, cap: 발표자료 표지, alt: "사회·경제적 요인이 부산시 구·군별 미분양 주택에 미치는 영향 발표자료 표지" }
 ---
 
 ## 문제

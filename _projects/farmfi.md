@@ -15,6 +15,7 @@ links:
   - { label: GitHub, url: "https://github.com/PNU-2026-AI-Hackathon/pnuai-b-01-b301", note: "(초기 버전 코드)" }
 result: 2026 블록체인&AI 해커톤 최우수상 2위, 하나 소셜벤처 아이디어 경진대회 최우수상 1위
 images:
+  - { file: report-farmpi-1.jpg, cap: "발표자료 표지, 팀 B301", alt: "공간과 사람, 자본을 연결해 도심 공실을 스마트팜 매장으로 전환하는 플랫폼 FarmFi 발표 표지. 휴대폰 앱 화면과 노트북 웹 화면이 함께 놓여 있다" }
   - { file: farmfi.png, cap: "팜피 서비스 첫 화면, farmfi.co.kr", alt: 팜피 서비스 첫 화면 }
   - { file: report-farmpi-2.jpg, cap: "웹, 앱, 매장을 잇는 운영 흐름", alt: "공실 발굴부터 성과 배분까지 웹, 앱, 매장을 잇는 운영 흐름" }
   - { file: report-farmpi-3.jpg, cap: 본인확인부터 배당까지의 자금 구조, alt: 본인확인부터 단계별 설비 대금 지급과 배당까지의 자금 구조 }
