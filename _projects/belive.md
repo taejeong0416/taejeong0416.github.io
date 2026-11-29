@@ -8,7 +8,7 @@ lede: "가상 매물 두 개를 비교하는 질문으로 생활 취향을 학�
 meta:
   - { label: 역할, value: 4인 팀에서 개발 }
   - { label: 기간, value: 2026.07-11 }
-  - { label: 기술, value: "React, Vite, TypeScript, Zustand, Naver Maps JS API, Claude API, Gemini API, Cloudflare Pages, NestJS, PostGIS", card: "React, TypeScript, Naver Maps, LLM API" }
+  - { label: 기술, value: "React, TypeScript, Naver Maps API, Claude API, Gemini API, Cloudflare Pages", card: "React, TypeScript, Naver Maps, LLM API" }
   - { label: 데이터, value: "부산도시공사 주택 데이터, 선도소프트 상권 GIS, 공공데이터", card: false }
   - { label: 상태, value: 설문용 체험 서비스 운영 중 }
 links:
@@ -45,7 +45,7 @@ images:
 서비스는 [bmc-housing.pages.dev](https://bmc-housing.pages.dev)에서 볼 수 있다. 설문 운영 기간은 2026년 9월 말부터 2027년 2월까지로 잡혀 있다.
 {: .soft}
 
-## 판단과<br>트레이드오프
+## 의사결정
 
 본선 뒤 부산도시공사가 청약센터 개선 설문에 Be:live를 쓰겠다고 요청했다. 단지 데이터와 취향 랭킹은 이미 브라우저에서 계산되고 서버가 필요한 일은 AI 검색의 API 키를 숨기는 것뿐이어서, NestJS와 PostGIS 서버 대신 Cloudflare Pages 정적 배포와 함수 하나로 운영하기로 했다. 무료 플랜이 기관 용도를 허용하고 월 100명 예상 트래픽에도 충분했다.
 

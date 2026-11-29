@@ -9,7 +9,7 @@ lede: 청년을 위한 정책·장학금·기업·대학·금융 혜택 추천 �
 meta:
   - { label: 역할, value: 3인 팀에서 AI 혜택 비서 평가와 모바일 앱 }
   - { label: 기간, value: 2026.03-진행 중 }
-  - { label: 기술, value: "Rust(Axum, SQLx), Ollama, Qwen3-1.7B, e5 임베딩, React Native(Expo), TypeScript, PostgreSQL(Supabase)", card: "Rust Axum, Ollama 소형 모델, Expo" }
+  - { label: 기술, value: "Rust(Axum), Ollama, React Native(Expo), TypeScript, PostgreSQL(Supabase)", card: "Rust Axum, Ollama 소형 모델, Expo" }
   - { label: 상태, value: "Android 테스트 빌드, 출시 전" }
 links:
   - { label: GitHub, url: "https://github.com/woominsung1116/mazimi-app", note: "(공개 스냅샷)" }
@@ -36,9 +36,9 @@ AI 혜택 비서는 알림 켜기, 저장, 신청 상태 기록처럼 상태를 
 
 팀은 2026년 9월 웹 앱과 API, 수집 워커를 오라클 클라우드에 배포했고, 10월에 Android 테스트 빌드를 만들었다. 평가를 운영 경로에 맞추고 규칙 합의로 카드 누락을 줄인 작업은 11월 26일 병합됐고, 이후 개선은 카드 정확도와 요청하지 않은 카드 수로 판단한다.
 
-## 판단과<br>트레이드오프
+## 의사결정
 
-팀은 요청 문장을 외부 모델 API로 보내지 않기로 함께 정하고, 자체 서버의 CPU에서 미세조정한 소형 모델을 돌리는 구조를 택했다.
+팀은 요청 문장을 외부 모델 API로 보내지 않기로 함께 정하고, 자체 서버의 CPU에서 미세조정한 Qwen3-1.7B 소형 모델을 돌리는 구조를 택했다.
 
 <div class="trade"><div><h3>얻은 것</h3><p>요청 문장이 외부로 나가지 않는다. 모델에는 개인정보를 가린 문장만 들어가고, 사용자가 늘어도 API 비용이 늘지 않는다.</p></div><div><h3>포기한 것</h3><p>큰 모델의 이해력이다. 소형 모델이 짧은 명령과 여러 일을 한 번에 시키는 요청을 자주 확신하지 못했다. 판단 모델을 하나 더 붙이면 서버의 모델 슬롯이 하나라 처리량이 절반이 되므로, 이미 있는 어휘 규칙과 모델의 읽기를 맞춰 보는 방식으로 보완했다.</p></div></div>
 

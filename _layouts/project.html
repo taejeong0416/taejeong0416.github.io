@@ -12,9 +12,10 @@
 
 <header class="bar">
   <div class="wrap">
-    <a class="logo" href="{{ '/' | relative_url }}">박태정</a>
-    <span class="crumb">PROJECT ARCHIVE / No. {{ no }}</span>
     <a class="back" href="{{ '/' | relative_url }}#{{ page.slug }}">← 목록으로</a>
+    {%- capture total %}{% if projects.size < 10 %}0{% endif %}{{ projects.size }}{% endcapture %}
+    <span class="crumb">Projects / {{ no }} of {{ total }}</span>
+    <a class="logo" href="{{ '/' | relative_url }}">박태정</a>
   </div>
   <div class="progress" id="progress"></div>
 </header>

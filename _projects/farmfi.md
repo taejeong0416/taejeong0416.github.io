@@ -8,7 +8,7 @@ lede: 공간·사람·자본을 연결해 도심 공실을 지속 가능한 스�
 meta:
   - { label: 역할, value: 4인 팀에서 백엔드 }
   - { label: 기간, value: 2026.04-10 }
-  - { label: 기술, value: "Next.js, TypeScript, Prisma, Supabase, Solidity, Foundry, OmniOne Chain(Besu), Gemini API", card: "Next.js, Supabase, Solidity, OCR과 Vision" }
+  - { label: 기술, value: "Next.js, TypeScript, Prisma, Supabase, Solidity, Foundry, OmniOne Chain, Gemini API", card: "Next.js, Supabase, Solidity, OCR과 Vision" }
   - { label: 상태, value: 라이브 데모 공개 }
 links:
   - { label: 데모, url: "https://farmfi.co.kr" }
@@ -53,7 +53,7 @@ images:
 서비스는 [farmfi.co.kr](https://farmfi.co.kr)에서 데모로 볼 수 있다. 설명은 블록체인&AI 해커톤 결선 제출본을 기준으로 했다.
 {: .soft}
 
-## 판단과<br>트레이드오프
+## 의사결정
 
 AI가 증빙을 판독해도 그 판정만으로 돈이 나가지 않게 했다. AI 검증이 실패하면 단계별 지급이 나가지 않고, 영수증의 구매 항목과 현장 사진의 검출 객체가 같은 설비 범주를 하나 이상 공유해야 통과한다. 판독 실패나 센서 결측은 조건 미충족과 나눠 "판정할 수 없음"으로 두고 관리자 검토로 넘겼는데, 둘을 섞으면 운영자가 자기 잘못이 아닌 일로 지급을 받지 못하기 때문이다.
 

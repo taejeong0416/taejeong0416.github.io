@@ -8,7 +8,7 @@ lede: 오픈소스 OCR과 sLLM 후보를 물류와 은행 문서로 평가해 �
 meta:
   - { label: 역할, value: 4인 팀에서 리서치와 백엔드 }
   - { label: 기간, value: 2026.04-05 }
-  - { label: 기술, value: "PaddleOCR-VL(vLLM), Ollama와 qwen3, BGE-M3, Qdrant, FastAPI, Next.js 15, langchain-text-splitters", card: "PaddleOCR-VL, qwen3, Qdrant, FastAPI" }
+  - { label: 기술, value: "PaddleOCR-VL, vLLM, Ollama, Qdrant, FastAPI, Next.js", card: "PaddleOCR-VL, Qdrant, FastAPI" }
   - { label: 프로그램, value: "미래내일 일경험, 참여 기업 언커먼랩", card: false }
   - { label: 상태, value: MVP 완성 }
 links:
@@ -49,7 +49,7 @@ Ministral-3-8B는 RTX 3060 12GB에서 로딩 중 VRAM이 모자라 테스트하�
 물류 문서 5개를 chunk_size 1500으로 나눈 결과다. overlap을 30%까지 올려도 잘린 표는 복원되지 않고 토큰 비용만 늘었다.
 {: .soft}
 
-## 판단과<br>트레이드오프
+## 의사결정
 
 4주차 과제는 표가 청킹에서 잘렸을 때 overlap이 복원에 도움이 되는지 확인하는 것이었다. 실험해 보니 PaddleOCR-VL은 표를 줄바꿈 없는 HTML `<table>` 한 줄로 내보내서, 문자와 줄 단위로 겹치는 overlap으로는 표 구조를 되살릴 수 없었다. 팀 분석 문서가 권장한 `\n|` separator도 마크다운 파이프 표를 전제한 것이라 결과가 기본 조건과 같았다.
 
