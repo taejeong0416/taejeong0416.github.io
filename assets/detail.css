@@ -89,7 +89,7 @@ a.inline:hover { text-decoration: underline; }
 
 /* 섹션 */
 .sec { display: grid; grid-template-columns: 260px 1fr; gap: 56px; padding: 72px 0; border-top: 1px solid var(--line); }
-.sec .side { align-self: start; }
+.sec .side { align-self: start; margin-top: -27px; }   /* 제목 첫 글자를 본문 첫 줄에 맞춘다 */
 .sec .side .n { font-family: var(--display); font-weight: 800; font-size: 14px; color: var(--soft); }
 .sec .side h2 { font-family: var(--display); font-weight: 800; font-size: 30px; line-height: 1.2; letter-spacing: -0.03em; margin-top: 6px; }
 .sec .body { max-width: 700px; font-size: 17px; line-height: 1.75; color: var(--ink); }
@@ -144,7 +144,7 @@ a.inline:hover { text-decoration: underline; }
   .photo { padding: 8px 8px 30px; }
   .gallery-info .now { min-height: 0; }
   .sec { grid-template-columns: 1fr; gap: 16px; padding: 48px 0; }
-  .sec .side { position: static; }
+  .sec .side { position: static; margin-top: 0; }
   .sec .side h2 { font-size: 26px; }
   .sec .body { font-size: 16px; }
   .trade { grid-template-columns: 1fr; }
