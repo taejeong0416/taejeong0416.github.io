@@ -1,5 +1,5 @@
 ---
-order: 3
+order: 4
 title: 팜피(FarmFi)
 nav: 팜피
 summary: 공간·사람·자본을 연결해 도심 공실을 지속 가능한 스마트팜 매장으로 전환하는 플랫폼

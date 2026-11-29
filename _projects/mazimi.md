@@ -1,5 +1,5 @@
 ---
-order: 1
+order: 2
 field: AI 서비스, 모바일 앱
 title: 마지미(Mazimi)
 nav: 마지미
