@@ -7,7 +7,7 @@ description: "가상 매물 비교로 생활 취향을 학습해 부산 공공�
 lede: "가상 매물 두 개를 비교하는 질문으로 생활 취향을 학습해 부산 공공임대주택을 추천하는 웹 서비스다. DIVE 2026 글로벌 데이터 해커톤에서 4인 팀으로 발제사상 2위를 받았고, 나는 개발과 부산도시공사 청약센터 설문용 체험 서비스 운영을 맡았다."
 meta:
   - { label: 역할, value: "4인 팀에서 서비스 구현을 맡고 취향 학습 모델 설계에 참여" }
-  - { label: 기간, value: 2026.07-11 }
+  - { label: 기간, value: 2026.07-10 }
   - { label: 기술, value: "React, TypeScript, Naver Maps API, Claude API, Gemini API, Cloudflare Pages", card: "React, TypeScript, Naver Maps, LLM API" }
   - { label: 데이터, value: "부산도시공사 주택 데이터, 선도소프트 상권 GIS, 공공데이터", card: false }
   - { label: 상태, value: 설문용 체험 서비스 운영 중 }

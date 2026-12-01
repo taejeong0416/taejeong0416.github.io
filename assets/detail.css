@@ -135,7 +135,7 @@ a.inline:hover { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
 
 @media (max-width: 900px) {
-  .wrap { padding: 0 16px; }
+  .wrap { padding: 0 clamp(16px, 5vw, 40px); max-width: 720px; }
   .bar .crumb { display: none; }
   .head { grid-template-columns: 1fr; gap: 0; padding: 40px 0 32px; }
   .head h1 { font-size: 36px; }
