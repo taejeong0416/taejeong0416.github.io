@@ -1,5 +1,5 @@
 ---
-order: 9
+order: 11
 featured: false
 field: 데이터 분석
 title: 부산 미분양 원인 분석
